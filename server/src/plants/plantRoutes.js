@@ -16,7 +16,7 @@ router.post(
   authorization.verifyToken,
   authorization.isAdmin,
   upload.single('image'),
-  plantController.addNew
+  plantController.addNew,
 );
 
 export default router;

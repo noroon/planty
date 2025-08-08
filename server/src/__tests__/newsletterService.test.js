@@ -2,7 +2,7 @@ import request from 'supertest';
 import mongoose from 'mongoose';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 import app from '../app';
-import NewsletterSubscriber from '../newsletter/newsletterModel';
+import NewsletterSubscriber from '../newsletterSubscribers/newsletterSubscriberModel';
 
 let mongoServer;
 

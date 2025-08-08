@@ -1,12 +1,12 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import Header from './components/Header/index.js';
-import Footer from './components/Footer/index.js';
-import PrivateRoute from './routes/PrivateRoute.js';
-import AdminRoute from './routes/AdminRoute.js';
+import Header from './components/Header';
+import Footer from './components/Footer';
+import PrivateRoute from './routes/PrivateRoute';
+import AdminRoute from './routes/AdminRoute';
 
-import { routes, privateRoutes, adminRoutes } from './routes/routes.config.js';
-import { AuthProvider } from './context/index.js';
+import { routes, privateRoutes, adminRoutes } from './routes/routes.config';
+import { AuthProvider } from './context';
 
 function App() {
   return (

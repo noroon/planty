@@ -8,13 +8,13 @@ router.get(
   '/plant-request',
   authorization.verifyToken,
   authorization.isAdmin,
-  plantRequestController.get
+  plantRequestController.get,
 );
 
 router.post(
   '/plant-request',
   authorization.verifyToken,
-  plantRequestController.addNew
+  plantRequestController.addNew,
 );
 
 export default router;

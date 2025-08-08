@@ -21,7 +21,7 @@ const pottingMixController = {
   async addNew(req, res, next) {
     try {
       const { statusCode, responseObj } = await pottingMixService.addPottingMix(
-        req.body
+        req.body,
       );
       res.status(statusCode).json(responseObj);
     } catch (err) {

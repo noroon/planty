@@ -34,7 +34,7 @@ const plantController = {
 
       const { statusCode, responseObj } = await plantService.addPlant(
         req.body,
-        imageKey
+        imageKey,
       );
 
       res.send({ imagePath: `images/${imageKey}` });

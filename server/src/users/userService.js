@@ -52,7 +52,9 @@ const userService = {
       const user = await User.findOne({ email });
 
       if (user && (await bcrypt.compare(password, user.password))) {
-        const { _id, name, isAdmin, isVerified, myCollection } = user;
+        const {
+          _id, name, isAdmin, isVerified, myCollection,
+        } = user;
 
         const token = jwt.sign(
           {
@@ -64,7 +66,7 @@ const userService = {
             myCollection,
           },
           config.token_key,
-          { expiresIn: '2h' }
+          { expiresIn: '2h' },
         );
         return { statusCode: 200, resObj: { status: 'ok', token } };
       }
@@ -126,7 +128,7 @@ const userService = {
           myCollection: savedUser.myCollection,
         },
         config.token_key,
-        { expiresIn: '2h' }
+        { expiresIn: '2h' },
       );
 
       return {
@@ -168,7 +170,7 @@ const userService = {
           myCollection: updatedUser.myCollection,
         },
         config.token_key,
-        { expiresIn: '2h' }
+        { expiresIn: '2h' },
       );
 
       return {

@@ -2,7 +2,7 @@ import request from 'supertest';
 import mongoose from 'mongoose';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 import app from '../app';
-import PlantRequest from '../requests/requestModel';
+import PlantRequest from '../plantRequests/plantRequestModel';
 import User from '../users/userModel';
 import loginUser from './userService.test';
 

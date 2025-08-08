@@ -12,7 +12,7 @@ const plantRequestController = {
   async addNew(req, res, next) {
     try {
       const { statusCode, responseObj } = await plantRequestService.addRequest(
-        req.body
+        req.body,
       );
       res.status(statusCode).json(responseObj);
     } catch (err) {
