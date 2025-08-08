@@ -1,9 +1,0 @@
-type: object
-required:
-  - plant name
-properties:
-  name:
-    type: string
-    description: The name of the plant that the user wants to see in the application
-example:
-  name: alocasia polly

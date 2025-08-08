@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+.yarn
+.yarnrc.yml
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+coverage/
+uploads/
+
+# Env files
+.env
+.env.dev
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# API Docs generated
+openAPIDocumentation/
+*.yaml
