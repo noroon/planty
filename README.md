@@ -78,3 +78,90 @@ Prezentáció: https://www.canva.com/design/DAFECIbudzk/1CS5wlvigE493pT15rhD2Q/v
 - docker-compose --env-file ./.env.dev up parancs futtatása
   - Planty-app: http://localhost:3000/
   - Open API dokumentáció http://localhost:4000/
+
+
+# 🌱 Planty – Indoor Plant App
+
+Fullstack plant management app for plant lovers, designed to help users manage and explore plant care tips, substrates, and their own collection.
+
+[GitHub Repository](https://github.com/noroon/planty)  
+[Live demo (optional)](https://yourlink.vercel.app)  
+[Presentation (Canva)](https://www.canva.com/design/DAFECIbudzk/...)
+
+---
+
+## 📚 Table of Contents
+- [Description](#description)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Installation](#installation)
+- [Usage](#usage)
+- [API Docs](#api-docs)
+
+---
+
+## ✨ Description
+
+Planty is a fullstack application that allows users to browse an indoor plant database, manage their own plant collection, create and view substrate recipes, and subscribe to a newsletter.
+
+Logged-in users can:
+- Create a personal plant collection
+- Request new plants to be added by the admin
+- Add substrate mix recipes
+- Update their profile
+
+Admins can:
+- Approve user-submitted plant requests
+- Add new plant cards
+- Manage substrate recipes
+
+---
+
+## ⚙️ Features
+
+### Guest users:
+- View all plants
+- Register with email/password
+
+### Registered users:
+- Login/logout
+- Edit username and email
+- Create a personal collection
+- Add substrate recipes
+
+### Admins:
+- Manage plant requests
+- Add plant cards
+- Add substrate recipes
+
+---
+
+## 🧰 Tech Stack
+
+### Backend:
+- Node.js, Express.js
+- MongoDB, Mongoose
+- JSON Web Token
+- Docker
+
+### Frontend:
+- React
+- Bootstrap (optional Tailwind refactor planned)
+- TypeScript (refactor in progress)
+
+### API:
+- OpenAPI / Swagger
+
+---
+
+## 🚀 Getting Started
+
+### Backend
+
+```bash
+# Install dependencies
+yarn install
+
+# Create .env file based on .env.example
+# Start server
+yarn start
